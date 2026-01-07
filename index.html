@@ -7,76 +7,84 @@
 
     <style>
         body {
-            font-family: "Segoe UI", Tahoma, sans-serif;
+            font-family: "Segoe UI", Arial, sans-serif;
             margin: 0;
-            background: #0f172a; /* dark slate */
-            color: #e5e7eb;
-            line-height: 1.6;
+            background: #2b2f36; /* charcoal */
+            color: #eaecef;
+            line-height: 1.65;
         }
 
         header {
-            background: linear-gradient(135deg, #0ea5e9, #22c55e);
-            color: #020617;
+            background: #1f3a5f; /* steel blue */
+            color: #ffffff;
             padding: 45px 20px;
             text-align: center;
         }
 
         header h1 {
-            margin-bottom: 8px;
-            font-size: 2.4rem;
+            margin-bottom: 10px;
+            font-size: 2.5rem;
         }
 
         header p {
-            margin: 6px 0;
+            margin: 8px 0;
             font-weight: 500;
         }
 
-        a {
-            color: #22c55e;
-            text-decoration: none;
+        header a {
+            color: #ffb703; /* accent orange */
+            font-weight: 600;
         }
 
         section {
             max-width: 1100px;
             margin: auto;
-            padding: 35px 22px;
+            padding: 35px 24px;
         }
 
         h2 {
-            color: #38bdf8;
-            border-bottom: 2px solid #1e293b;
-            padding-bottom: 6px;
-            margin-bottom: 20px;
+            color: #9ec5fe;
+            border-bottom: 2px solid #3f4652;
+            padding-bottom: 8px;
+            margin-bottom: 22px;
         }
 
         ul {
-            padding-left: 20px;
+            padding-left: 22px;
         }
 
         .skills span {
             display: inline-block;
-            background: #1e293b;
-            color: #e5e7eb;
+            background: #3f4652;
+            color: #ffffff;
             margin: 6px;
-            padding: 8px 14px;
-            border-radius: 8px;
+            padding: 9px 15px;
+            border-radius: 6px;
             font-size: 14px;
         }
 
         .card {
-            background: #020617;
-            padding: 18px;
-            margin: 18px 0;
-            border-radius: 12px;
-            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+            background: #353a40;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.35);
         }
 
         footer {
-            background: #020617;
-            color: #94a3b8;
+            background: #1f2933;
+            color: #cbd5e1;
             text-align: center;
-            padding: 16px;
+            padding: 18px;
             font-size: 14px;
+        }
+
+        a {
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
         }
     </style>
 </head>
@@ -96,9 +104,9 @@
 <section>
     <h2>About Me</h2>
     <p>
-        I am an Electronics and Communication Engineering graduate with strong fundamentals in embedded systems,
-        microcontrollers, and low-level programming. I enjoy working close to hardware—understanding registers,
-        memory, communication protocols, and timing—to build reliable and efficient systems.
+        Electronics and Communication Engineering graduate with strong fundamentals in embedded systems,
+        microcontrollers, and low-level programming. Interested in developing reliable hardware–software
+        solutions and continuously improving system-level understanding.
     </p>
 </section>
 
@@ -115,19 +123,16 @@
     <h2>Technical Skills</h2>
     <div class="skills">
         <span>C (Advanced)</span>
-        <span>C++ (OOP)</span>
-        <span>Shell Scripting</span>
-        <span>Data Structures</span>
+        <span>C++</span>
         <span>Embedded C</span>
         <span>PIC18F4580</span>
         <span>UART</span>
         <span>SPI</span>
         <span>I²C</span>
         <span>CAN</span>
-        <span>Timers & Interrupts</span>
         <span>ADC</span>
-        <span>LCD Interfacing</span>
-        <span>Verilog (Basics)</span>
+        <span>Timers</span>
+        <span>Interrupts</span>
         <span>MPLAB</span>
         <span>XC8</span>
         <span>GCC</span>
@@ -138,112 +143,26 @@
     <h2>Experience & Training</h2>
     <div class="card">
         <strong>Advanced Embedded Systems Trainee</strong> – Emertxe Information Technologies, Bangalore
-        <p>
-            Hands-on training in embedded C, microcontroller architecture, peripherals, communication protocols,
-            and system-level programming. Government of India certified program aligned with Skill India / NSDC.
-        </p>
+        <p>Hands-on training in embedded C, microcontroller architecture, peripherals, and protocols.</p>
     </div>
 
     <div class="card">
         <strong>Embedded Systems Intern</strong> – NIELIT
-        <p>
-            Worked on Embedded C programming and microcontroller fundamentals with practical hardware interfacing.
-        </p>
+        <p>Worked on Embedded C programming and practical hardware interfacing.</p>
     </div>
 
     <div class="card">
         <strong>Industrial Exposure</strong> – KELTRON, Kerala
-        <p>
-            Gained exposure to semiconductor component manufacturing including resistors, capacitors,
-            and supercapacitors.
-        </p>
+        <p>Exposure to semiconductor component manufacturing and electronic systems.</p>
     </div>
 </section>
 
 <section>
-    <h2>Projects (Embedded & Software)</h2>
-
+    <h2>Projects</h2>
     <div class="card">
-        <h3>CAN-Based Node Communication System</h3>
-        <p>
-            Implemented reliable CAN-based communication between two PIC18F4580 microcontroller nodes.
-            Configured bit timing, message filtering, arbitration, and error handling with real-time LCD display.
-        </p>
-        <p><strong>Technologies:</strong> Embedded C, PIC18F4580, CAN, ADC, Timers, Interrupts, LCD</p>
+        <strong>CAN-Based Node Communication System</strong>
+        <p>Implemented reliable CAN communication between PIC18F4580 nodes with real-time LCD display.</p>
     </div>
-
-    <div class="card">
-        <h3>Inverted Search Engine</h3>
-        <p>
-            Designed a file-based inverted index to enable fast keyword searching across multiple text files,
-            simulating search-engine behavior.
-        </p>
-        <p><strong>Technologies:</strong> Advanced C, Hash Tables, Linked Lists, File Handling</p>
-    </div>
-
-    <div class="card">
-        <h3>Arbitrary Precision Calculator</h3>
-        <p>
-            Implemented arithmetic operations on very large numbers using doubly linked lists,
-            overcoming standard data type limitations.
-        </p>
-        <p><strong>Technologies:</strong> C, Data Structures, Algorithm Analysis</p>
-    </div>
-
-    <div class="card">
-        <h3>MP3 ID3 Tag Reader & Editor</h3>
-        <p>
-            Developed a command-line tool to read and edit MP3 metadata while preserving file integrity.
-        </p>
-        <p><strong>Technologies:</strong> C, File Handling, String Processing</p>
-    </div>
-
-    <div class="card">
-        <h3>LSB Image Steganography</h3>
-        <p>
-            Implemented data hiding and extraction using least significant bit manipulation in BMP images.
-        </p>
-        <p><strong>Technologies:</strong> Bitwise Operations, Binary File Handling</p>
-    </div>
-</section>
-
-<section>
-    <h2>Academic Projects</h2>
-
-    <div class="card">
-        <h3>Breast Cancer Detection using UWB Vivaldi Antenna</h3>
-        <p>
-            Designed and optimized a compact flexible Vivaldi antenna array for UWB microwave imaging
-            aimed at early-stage breast cancer detection.
-        </p>
-        <p><strong>Tools:</strong> CST Microwave Studio, VNA, MATLAB</p>
-    </div>
-
-    <div class="card">
-        <h3>Design and Implementation of 128-bit Adder</h3>
-        <p>
-            Designed and implemented a 128-bit hybrid adder using a Kogge–Stone prefix adder and
-            Carry Select Adder without multiplexers.
-        </p>
-        <p><strong>Tools:</strong> Xilinx Vivado</p>
-    </div>
-
-    <div class="card">
-        <h3>Three-Phase Bidirectional EV Charger (G2V / V2G)</h3>
-        <p>
-            Simulated a three-phase bidirectional EV charger with G2V and V2G modes using dq-axis control,
-            IGBT-based converters, and LCL filters.
-        </p>
-        <p><strong>Tools:</strong> MATLAB / Simulink</p>
-    </div>
-</section>
-
-<section>
-    <h2>Achievements</h2>
-    <ul>
-        <li>Co-Convener – National Level Techfest Xplore24</li>
-        <li>First Prize – Robotic Battle Competition (HESTIA’24)</li>
-    </ul>
 </section>
 
 <footer>

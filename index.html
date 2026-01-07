@@ -9,43 +9,44 @@
         body {
             font-family: "Segoe UI", Arial, sans-serif;
             margin: 0;
-            background: #2b2f36; /* charcoal */
-            color: #eaecef;
+            background-color: #f1f5f9; /* light slate */
+            color: #1e293b;
             line-height: 1.65;
         }
 
         header {
-            background: #1f3a5f; /* steel blue */
+            background-color: #0f2a44; /* navy */
             color: #ffffff;
             padding: 45px 20px;
             text-align: center;
         }
 
         header h1 {
-            margin-bottom: 10px;
             font-size: 2.5rem;
+            margin-bottom: 10px;
         }
 
         header p {
-            margin: 8px 0;
+            margin: 6px 0;
             font-weight: 500;
         }
 
         header a {
-            color: #ffb703; /* accent orange */
+            color: #ffd166; /* gold */
             font-weight: 600;
+            text-decoration: none;
         }
 
         section {
             max-width: 1100px;
             margin: auto;
-            padding: 35px 24px;
+            padding: 35px 22px;
         }
 
         h2 {
-            color: #9ec5fe;
-            border-bottom: 2px solid #3f4652;
-            padding-bottom: 8px;
+            color: #0f2a44;
+            border-bottom: 3px solid #cbd5e1;
+            padding-bottom: 6px;
             margin-bottom: 22px;
         }
 
@@ -55,36 +56,28 @@
 
         .skills span {
             display: inline-block;
-            background: #3f4652;
-            color: #ffffff;
+            background-color: #e2e8f0;
+            color: #0f172a;
             margin: 6px;
-            padding: 9px 15px;
+            padding: 8px 14px;
             border-radius: 6px;
             font-size: 14px;
         }
 
         .card {
-            background: #353a40;
+            background-color: #ffffff;
             padding: 20px;
-            margin: 20px 0;
+            margin: 18px 0;
             border-radius: 10px;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
         }
 
         footer {
-            background: #1f2933;
-            color: #cbd5e1;
+            background-color: #0f2a44;
+            color: #e5e7eb;
             text-align: center;
-            padding: 18px;
+            padding: 16px;
             font-size: 14px;
-        }
-
-        a {
-            text-decoration: none;
-        }
-
-        a:hover {
-            text-decoration: underline;
         }
     </style>
 </head>
@@ -106,7 +99,7 @@
     <p>
         Electronics and Communication Engineering graduate with strong fundamentals in embedded systems,
         microcontrollers, and low-level programming. Interested in developing reliable hardware–software
-        solutions and continuously improving system-level understanding.
+        solutions and gaining deep system-level understanding through hands-on projects.
     </p>
 </section>
 
@@ -123,8 +116,9 @@
     <h2>Technical Skills</h2>
     <div class="skills">
         <span>C (Advanced)</span>
-        <span>C++</span>
+        <span>C++ (OOP)</span>
         <span>Embedded C</span>
+        <span>Data Structures</span>
         <span>PIC18F4580</span>
         <span>UART</span>
         <span>SPI</span>
@@ -133,36 +127,139 @@
         <span>ADC</span>
         <span>Timers</span>
         <span>Interrupts</span>
+        <span>LCD Interfacing</span>
         <span>MPLAB</span>
         <span>XC8</span>
         <span>GCC</span>
+        <span>Verilog (Basics)</span>
     </div>
 </section>
 
 <section>
     <h2>Experience & Training</h2>
+
     <div class="card">
         <strong>Advanced Embedded Systems Trainee</strong> – Emertxe Information Technologies, Bangalore
-        <p>Hands-on training in embedded C, microcontroller architecture, peripherals, and protocols.</p>
+        <p>
+            Hands-on training in embedded C, microcontroller architecture, peripherals,
+            communication protocols, and system-level programming.
+        </p>
     </div>
 
     <div class="card">
         <strong>Embedded Systems Intern</strong> – NIELIT
-        <p>Worked on Embedded C programming and practical hardware interfacing.</p>
+        <p>
+            Worked on Embedded C programming and practical microcontroller interfacing.
+        </p>
     </div>
 
     <div class="card">
         <strong>Industrial Exposure</strong> – KELTRON, Kerala
-        <p>Exposure to semiconductor component manufacturing and electronic systems.</p>
+        <p>
+            Exposure to semiconductor component manufacturing including resistors,
+            capacitors, and supercapacitors.
+        </p>
     </div>
 </section>
 
 <section>
-    <h2>Projects</h2>
+    <h2>Projects (Embedded & Software)</h2>
+
     <div class="card">
-        <strong>CAN-Based Node Communication System</strong>
-        <p>Implemented reliable CAN communication between PIC18F4580 nodes with real-time LCD display.</p>
+        <h3>CAN-Based Node Communication System</h3>
+        <p>
+            Implemented CAN-based communication between two PIC18F4580 microcontroller nodes.
+            Configured bit timing, message filtering, arbitration, and error handling with
+            real-time LCD display.
+        </p>
+        <p><strong>Technologies:</strong> Embedded C, PIC18F4580, CAN, ADC, Timers, Interrupts, LCD</p>
     </div>
+
+    <div class="card">
+        <h3>Inverted Search Engine</h3>
+        <p>
+            Developed a file-based inverted index to enable fast keyword searching across
+            multiple text files.
+        </p>
+        <p><strong>Technologies:</strong> Advanced C, Hash Tables, Linked Lists, File Handling</p>
+    </div>
+
+    <div class="card">
+        <h3>Arbitrary Precision Calculator</h3>
+        <p>
+            Implemented arithmetic operations on very large numbers using doubly linked lists.
+        </p>
+        <p><strong>Technologies:</strong> C, Data Structures</p>
+    </div>
+
+    <div class="card">
+        <h3>MP3 ID3 Tag Reader & Editor</h3>
+        <p>
+            Built a command-line tool to read and modify MP3 metadata while preserving file integrity.
+        </p>
+        <p><strong>Technologies:</strong> C, File Handling</p>
+    </div>
+
+    <div class="card">
+        <h3>LSB Image Steganography</h3>
+        <p>
+            Implemented secure data hiding and extraction using least significant bit manipulation.
+        </p>
+        <p><strong>Technologies:</strong> Bitwise Operations, Binary File Processing</p>
+    </div>
+
+    <div class="card">
+        <h3>Command-Line Contact Manager</h3>
+        <p>
+            Developed a C-based address book application supporting create, search,
+            edit, delete, and sort operations with file persistence.
+        </p>
+        <p><strong>Technologies:</strong> C, File Handling, Sorting Algorithms</p>
+    </div>
+
+    <div class="card">
+        <h3>Lexical Analyzer</h3>
+        <p>
+            Implemented a lexical analyzer that tokenizes source code and removes comments and whitespace.
+        </p>
+        <p><strong>Technologies:</strong> C, String Processing, File Operations</p>
+    </div>
+</section>
+
+<section>
+    <h2>Academic Projects</h2>
+
+    <div class="card">
+        <h3>Breast Cancer Detection using UWB Vivaldi Antenna</h3>
+        <p>
+            Designed and optimized a compact flexible Vivaldi antenna array for UWB microwave imaging.
+        </p>
+        <p><strong>Tools:</strong> CST Microwave Studio, VNA, MATLAB</p>
+    </div>
+
+    <div class="card">
+        <h3>Design and Implementation of 128-bit Adder</h3>
+        <p>
+            Designed and implemented a 128-bit hybrid adder using Kogge–Stone and Carry Select architectures.
+        </p>
+        <p><strong>Tools:</strong> Xilinx Vivado</p>
+    </div>
+
+    <div class="card">
+        <h3>Three-Phase Bidirectional EV Charger (G2V / V2G)</h3>
+        <p>
+            Simulated a three-phase bidirectional EV charger using dq-axis control and IGBT-based converters.
+        </p>
+        <p><strong>Tools:</strong> MATLAB / Simulink</p>
+    </div>
+</section>
+
+<section>
+    <h2>Achievements</h2>
+    <ul>
+        <li>Co-Convener – National Level Techfest Xplore24</li>
+        <li>First Prize – Robotic Battle Competition (HESTIA’24)</li>
+    </ul>
 </section>
 
 <footer>
